@@ -1,0 +1,16 @@
+.{
+    .name = .nihon_kojin_bango,
+    .version = "0.1.0",
+    .fingerprint = 0x5421dc2d21b16f52, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}
