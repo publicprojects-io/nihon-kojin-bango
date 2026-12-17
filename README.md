@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/nihon-kojin-bango-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/nihon-kojin-bango-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/nihon-kojin-bango-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Individual Number](https://en.wikipedia.org/wiki/Individual_Number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`nihon-kojin-bango-c`](nihon-kojin-bango-c/) | [README](nihon-kojin-bango-c/README.md) | [spec](nihon-kojin-bango-c/spec/index.md) |
-| C++ | [`nihon-kojin-bango-cpp`](nihon-kojin-bango-cpp/) | [README](nihon-kojin-bango-cpp/README.md) | [spec](nihon-kojin-bango-cpp/spec/index.md) |
-| C# | [`nihon-kojin-bango-csharp`](nihon-kojin-bango-csharp/) | [README](nihon-kojin-bango-csharp/README.md) | [spec](nihon-kojin-bango-csharp/spec/index.md) |
-| Elixir | [`nihon-kojin-bango-elixir`](nihon-kojin-bango-elixir/) | [README](nihon-kojin-bango-elixir/README.md) | [spec](nihon-kojin-bango-elixir/spec/index.md) |
-| Go | [`nihon-kojin-bango-go`](nihon-kojin-bango-go/) | [README](nihon-kojin-bango-go/README.md) | [spec](nihon-kojin-bango-go/spec/index.md) |
-| Java | [`nihon-kojin-bango-java`](nihon-kojin-bango-java/) | [README](nihon-kojin-bango-java/README.md) | [spec](nihon-kojin-bango-java/spec/index.md) |
-| JavaScript | [`nihon-kojin-bango-javascript`](nihon-kojin-bango-javascript/) | [README](nihon-kojin-bango-javascript/README.md) | [spec](nihon-kojin-bango-javascript/spec/index.md) |
-| Kotlin | [`nihon-kojin-bango-kotlin`](nihon-kojin-bango-kotlin/) | [README](nihon-kojin-bango-kotlin/README.md) | [spec](nihon-kojin-bango-kotlin/spec/index.md) |
-| PHP | [`nihon-kojin-bango-php`](nihon-kojin-bango-php/) | [README](nihon-kojin-bango-php/README.md) | [spec](nihon-kojin-bango-php/spec/index.md) |
-| Python | [`nihon-kojin-bango-python`](nihon-kojin-bango-python/) | [README](nihon-kojin-bango-python/README.md) | [spec](nihon-kojin-bango-python/spec/index.md) |
-| Ruby | [`nihon-kojin-bango-ruby`](nihon-kojin-bango-ruby/) | [README](nihon-kojin-bango-ruby/README.md) | [spec](nihon-kojin-bango-ruby/spec/index.md) |
-| Rust | [`nihon-kojin-bango-rust`](nihon-kojin-bango-rust/) | [README](nihon-kojin-bango-rust/README.md) | [spec](nihon-kojin-bango-rust/spec/index.md) |
-| Swift | [`nihon-kojin-bango-swift`](nihon-kojin-bango-swift/) | [README](nihon-kojin-bango-swift/README.md) | [spec](nihon-kojin-bango-swift/spec/index.md) |
-| TypeScript | [`nihon-kojin-bango-typescript`](nihon-kojin-bango-typescript/) | [README](nihon-kojin-bango-typescript/README.md) | [spec](nihon-kojin-bango-typescript/spec/index.md) |
-| Zig | [`nihon-kojin-bango-zig`](nihon-kojin-bango-zig/) | [README](nihon-kojin-bango-zig/README.md) | [spec](nihon-kojin-bango-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/nihon-kojin-bango`](https://github.com/publicprojects-io/nihon-kojin-bango),
+administered by the `publicprojects-io/nihon-kojin-bango-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
