@@ -1,7 +1,7 @@
 ---
 title: "Specification: Individual Number (My Number) (Japan)"
 identifier: nihon-kojin-bango
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Individual Number (My Number) — 個人番号 / マイナンバー (Kojin Bangō / My Number) |
 | Country | Japan (日本 (Nihon)), ISO 3166 code `JP` |
 | Slug | `nihon-kojin-bango` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`nihon-kojin-bango`](https://github.com/publicprojects-io/nihon-kojin-bango/tree/main/implementations/rust) (Rust) |
 

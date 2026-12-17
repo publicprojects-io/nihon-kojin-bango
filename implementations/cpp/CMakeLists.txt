@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(nihon_kojin_bango
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Individual Number (My Number) of Japan"
   HOMEPAGE_URL "https://github.com/publicprojects-io/nihon-kojin-bango/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::nihon_kojin_
 include(FetchContent)
 FetchContent_Declare(nihon_kojin_bango
   GIT_REPOSITORY https://github.com/publicprojects-io/nihon-kojin-bango.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(nihon_kojin_bango)
 target_link_libraries(your_target PRIVATE publicprojects::nihon_kojin_bango)

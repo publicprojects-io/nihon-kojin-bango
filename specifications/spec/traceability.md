@@ -1,7 +1,7 @@
 ---
 title: "Traceability: Individual Number (My Number) (Japan)"
 identifier: nihon-kojin-bango
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Individual Number (My Number) (Japan)"
 identifier: nihon-kojin-bango
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -167,5 +167,5 @@ function number(s):
 
 ## Source
 
-The reference implementation is section `nihon-kojin-bango` of `generator/defs/nihon-kojin-bango/defs/rust.rs` in the Rust
+The reference implementation is section `nihon-kojin-bango` of `nihon-kojin-bango/defs/rust.rs` in the Rust
 generator, emitted as the crate [`nihon-kojin-bango`](https://github.com/publicprojects-io/nihon-kojin-bango/tree/main/implementations/rust).
